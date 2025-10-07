@@ -2,6 +2,10 @@
   "name": "anexante",
   "displayName": "anexante",
   "description": "Opens the default email client from VSCode with the selected file already attached.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jovi31/anexante.git"
+  },
   "version": "0.1.0",
   "engines": {
     "vscode": "^1.103.0"
