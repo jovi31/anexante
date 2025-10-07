@@ -1,0 +1,47 @@
+{
+  "name": "anexante",
+  "displayName": "anexante",
+  "description": "Opens the default email client from VSCode with the selected file already attached.",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.103.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "anexante.sendMail",
+        "title": "Send email with attachment"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "anexante.sendMail",
+          "when": "resourceExtname != ''", 
+          "group": "navigation"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "pretest": "npm run lint",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "@types/vscode": "^1.103.0",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2",
+    "eslint": "^9.34.0"
+  },
+  "dependencies": {
+    "winax": "^3.6.2"
+  }
+}
